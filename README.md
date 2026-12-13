@@ -63,13 +63,6 @@ The application uses local file-based storage to preserve library records.
 
 This project was developed to demonstrate the practical use of Data Structures, C++, and GUI development in a library management application.
 
-## Project Members
-
-1. **Muhammad Rehan Fazal**
-2. **Ameema Shoukat**
-
-**Department:** Software Engineering  
-**Institute:** Institute of Space Technology, Islamabad
 ## Repository Contents
 
 This repository contains the project's source code, documentation, and test files.
