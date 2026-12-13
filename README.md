@@ -1,21 +1,75 @@
-# Smart Library Management System — Simple Viva Layout
+# Smart Library Management System
 
-C++17 + Qt Widgets project with 10 pages, manual Singly/Doubly/Circular Linked Lists and a manual reservation Queue.
+A desktop-based Library Management System developed using C++17 and Qt Widgets as a Data Structures semester project.
 
-## Run
-1. Open `CMakeLists.txt` in Qt Creator.
-2. Select your compatible Qt 6 Desktop Kit.
-3. Build and Run.
+## Project Overview
 
-## Understand the code
-- `src/main.cpp`: application entry, MainWindow, calls GUI code.
-- `src/structures.hpp`: manual node classes and backend.
-- `src/gui/`: **4 topic-wise files** for the screens, buttons, refresh and saving.
-- `src/ds/`: **5 topic-wise files** for linked lists, Queue and issue/return logic.
-- `FUNCTION_INDEX.md`: exact files/functions for viva.
+The Smart Library Management System is designed to simplify common library operations through a graphical user interface. It helps manage books, members, book issuing, returns, transaction history, staff duty rotation, and reservations.
 
-**This version groups existing functions without intentionally changing their behavior.** Backend unit tests were run; a Windows Qt GUI build still needs verification in Qt Creator.
+## Main Features
 
+- Dashboard
+- Book Management
+- Member Management
+- Issue Book
+- Return Book
+- Transaction History
+- Staff Management
+- Staff Duty Rotation
+- Book Reservation Queue
+- Reports
 
-## Easy classroom code
-Open `CLASS_STYLE_GUIDE.md`. The 5 source files in `src/ds/` have been rewritten into readable C++ `Node*`/`while`/`if` style; GUI screens and functionality remain the same.
+## Data Structures Used
+
+The project demonstrates the practical implementation of the following data structures:
+
+1. **Singly Linked List:** Used for managing library records.
+2. **Doubly Linked List:** Used for maintaining transaction history.
+3. **Circular Linked List:** Used for staff duty rotation.
+4. **Queue:** Used for managing book reservations using the FIFO principle.
+
+These data structures are implemented manually in C++.
+
+## Technologies Used
+
+- C++
+- C++17
+- Qt Widgets
+- CMake
+- Qt Creator
+
+## Project Structure
+
+- `src/ds/` – Data structure implementations and library logic.
+- `src/gui/` – Graphical user interface modules.
+- `src/main.cpp` – Application entry point.
+- `src/structures.hpp` – Data structure declarations.
+- `tests/` – Test source files.
+- `docs/` – Project documentation.
+
+## How to Build and Run
+
+1. Install Qt 6 with a compatible Desktop Kit.
+2. Install CMake and a compatible C++ compiler.
+3. Open `CMakeLists.txt` in Qt Creator.
+4. Configure the project using the available Qt Desktop Kit.
+5. Build and run the application.
+
+## Data Storage
+
+The application uses local file-based storage to preserve library records.
+
+## Project Purpose
+
+This project was developed to demonstrate the practical use of Data Structures, C++, and GUI development in a library management application.
+
+## Project Members
+
+1. **Muhammad Rehan Fazal**
+2. **Ameema Shoukat**
+
+**Department:** Software Engineering  
+**Institute:** Institute of Space Technology, Islamabad
+## Repository Contents
+
+This repository contains the project's source code, documentation, and test files.
