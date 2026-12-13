@@ -1,0 +1,17 @@
+cmake_minimum_required(VERSION 3.16)
+project(SmartLibraryManagementSystem LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_AUTOMOC ON)
+set(CMAKE_AUTOUIC ON)
+set(CMAKE_AUTORCC ON)
+find_package(Qt6 REQUIRED COMPONENTS Widgets)
+qt_add_executable(SmartLibraryManagementSystem src/main.cpp src/structures.hpp)
+target_link_libraries(SmartLibraryManagementSystem PRIVATE Qt6::Widgets)
+if(WIN32)
+  set_target_properties(SmartLibraryManagementSystem PROPERTIES WIN32_EXECUTABLE TRUE)
+endif()
+
+# All .inc files are compiled by being included in their parent class; they are not standalone translation units.
+file(GLOB_RECURSE FUNCTION_FILES CONFIGURE_DEPENDS "src/gui/*.inc" "src/ds/*.inc")
+target_sources(SmartLibraryManagementSystem PRIVATE ${FUNCTION_FILES})
